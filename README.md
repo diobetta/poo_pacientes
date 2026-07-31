@@ -13,7 +13,7 @@ A aplicação foi organizada com uma classe base chamada `Paciente` e duas class
 
 ## Preview do terminal
 
-![Preview do terminal](assets/preview-terminal.png)
+![Preview do terminal](assets/preview.png)
 
 
 ---
