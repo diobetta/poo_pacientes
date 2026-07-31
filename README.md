@@ -263,18 +263,6 @@ Se não houver glosa, o valor pode ser informado como `0`.
 
 ---
 
-## Correções aplicadas após revisão
-
-Esta versão foi atualizada com três correções principais:
-
-| Correção | Antes | Depois |
-|---|---|---|
-| Cálculo do desconto | O desconto era aplicado apenas sobre o valor base da consulta | O desconto passou a ser aplicado sobre o total com taxa de urgência |
-| Valor da glosa | `valor_glosa` era obrigatório no método `registrar_autorizacao()` | `valor_glosa` passou a ter valor padrão `0` |
-| Exibição do desconto | O desconto aparecia como decimal, exemplo `0.1` | O desconto passou a aparecer como porcentagem, exemplo `10%` |
-
----
-
 ## Orientações de uso
 
 - Para perguntas de confirmação, digite `sim` ou `nao`;
